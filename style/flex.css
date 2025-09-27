@@ -1,0 +1,59 @@
+.container{
+    display: flex;
+    margin: 20px;
+    gap: 20px;
+}
+.container div{
+    border: 2px solid black;
+    height: 50px;
+    width: 200px;
+    font-size: 2em;
+}
+.box-container{
+    display: flex;
+    gap: 50px;
+}
+.box{
+    font-size: 2em;
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+}
+.user-container{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    gap: 20px;
+
+}
+.user{
+    border: 2px solid chocolate;
+    font-size: 2em;
+    width: 100px ;
+    height: 100px;
+    background-color: aqua;
+}
+.card-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+nav ul {
+    display: flex;
+}
+
+nav li {
+    list-style: none;
+    margin-right: 10px;
+}
+nav li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+nav li a:hover {
+    background-color: rgb(119, 188, 199);
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}

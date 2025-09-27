@@ -1,0 +1,33 @@
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    height: 800px;
+}
+.box{
+    background-color: brown;
+    font-size: 4em;
+    height: 200px;
+    width: 50%;
+    text-align: center;
+}
+nav ul {
+    display: flex;
+}
+
+nav li {
+    list-style: none;
+    margin-right: 10px;
+}
+nav li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+nav li a:hover {
+    background-color: rgb(119, 188, 199);
+    color: white;
+    padding: 5px;
+    border-radius: 5px;
+}
